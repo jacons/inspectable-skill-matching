@@ -2,6 +2,15 @@
 
 # Inspectable Skill Matching for Accountable Candidate Ranking
 
+[Andrea Iommi](https://orcid.org/0009-0007-8337-3695)<sup>1</sup>,
+[Anna Monreale](https://orcid.org/0000-0001-8541-0284)<sup>1,2</sup>,
+[Salvatore Ruggieri](https://orcid.org/0000-0002-1917-6087)<sup>1,2</sup>
+
+<sup>1</sup> University of Pisa, Pisa, Italy &nbsp;&nbsp; <sup>2</sup> ISTI-CNR, Pisa, Italy
+
+**Accepted at [ECIR 2027](#citation)**, the 49th European Conference on Information Retrieval
+(IR-for-Good track), Southampton, UK, 21-25 March 2027.
+
 Code and data for the paper *Inspectable Skill Matching for Accountable Candidate Ranking*. The
 repository builds job-CV fitness features with skill-matching functions grounded in two
 knowledge bases (ESCO and O*NET), trains a LightGBM ranker on each feature set, and compares the
@@ -48,11 +57,11 @@ The supplementary material is in [`supplemental_materials.pdf`](supplemental_mat
 
 ## What is not included
 
-The paper is under double-blind review, and two datasets cannot be redistributed:
+Two datasets cannot be redistributed:
 
 - the CVs, obtained from the FINDHR project, for privacy reasons;
 - the job offers, provided by an HR company under an agreement. Publishing them would also
-  identify the company and, through it, the authors.
+  identify the company.
 
 For the same reasons the repository leaves out every file that holds or derives from their
 text:
@@ -169,6 +178,20 @@ supplementary material (`kb_expl_examples/expl1-4`), but it needs the private jo
 - [`kb_mapper/README.md`](kb_mapper/README.md): the mapping cascade and its output.
 - [`feature_engineering/README.md`](feature_engineering/README.md): skill fitness methods and the fitness matrix.
 
+## Citation
+
+The paper will appear in the proceedings of ECIR 2027. Until then, please cite it as:
+
+```bibtex
+@inproceedings{iommi2027inspectable,
+  author    = {Iommi, Andrea and Monreale, Anna and Ruggieri, Salvatore},
+  title     = {Inspectable Skill Matching for Accountable Candidate Ranking},
+  booktitle = {Advances in Information Retrieval - 49th European Conference on Information Retrieval, {ECIR} 2027},
+  year      = {2027},
+  note      = {To appear}
+}
+```
+
 ## Data sources and licenses
 
 - ESCO v1.2.1, European Commission, reused under the Commission's reuse policy
@@ -179,6 +202,9 @@ supplementary material (`kb_expl_examples/expl1-4`), but it needs the private jo
 - The code is released under the MIT license ([`LICENSE`](LICENSE)).
 
 ## Acknowledgements
+
+This work has been partially supported by the EU Horizon Europe project FINDHR (grant agreement
+No. 101070212).
 
 The documentation (this README and the module READMEs) and the logo were written by Claude
 (Anthropic), under human supervision: the authors reviewed and edited every part.
